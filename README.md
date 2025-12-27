@@ -18,7 +18,7 @@ I built a complete ecosystem for debugging algorithmic pipelines:
 
 1.  **X-Ray SDK**: A lightweight, generic TypeScript library to instrument any Node.js/Browser code.
 2.  **Interactive Dashboard**: A React-based UI to visualize traces, replay decisions, and inspect "Why" data.
-3.  **Demo Ecosystem**: Two production-grade examples demonstrating the system's flexibility.
+3.  **Demo Ecosystem**: Two realistic domain-independent examples.
 
 ---
 
